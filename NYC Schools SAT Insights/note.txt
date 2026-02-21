@@ -1,0 +1,53 @@
+Project Note: NYC High School SAT Performance Analysis
+
+Objective:
+The project analyzes SAT performance across New York City public high schools to identify top-performing schools, schools excelling in mathematics, and boroughs with the most variable SAT outcomes. This helps policymakers, educators, and parents understand academic strengths and disparities across the city.
+
+Dataset:
+
+Source: schools.csv
+
+Key columns:
+
+school_name – Name of the school
+
+borough – NYC borough where the school is located
+
+average_math, average_reading, average_writing – Average SAT scores per subject
+
+percent_tested – Percentage of students who took the SAT
+
+Methodology:
+
+Finding Schools with the Best Math Scores:
+
+Filter schools where average_math ≥ 640 (80% of max 800).
+
+Sort by average_math descending to identify top math performers.
+
+Identifying the Top 10 Performing Schools:
+
+Calculate total_SAT = average_math + average_reading + average_writing.
+
+Select the 10 schools with the highest total_SAT scores.
+
+Visualize the results with a bar chart.
+
+Locating the Borough with the Largest SAT Variation:
+
+Group schools by borough.
+
+Calculate number of schools, mean total_SAT, and standard deviation std_SAT.
+
+Identify the borough with the largest std_SAT to highlight variation in performance.
+
+Results:
+
+best_math_schools – DataFrame of schools excelling in math.
+
+top_10_schools – DataFrame and bar chart of top overall SAT performers.
+
+largest_std_dev – DataFrame showing the borough with the largest variation in SAT scores, including average and standard deviation.
+
+Conclusion:
+This project provides a clear overview of NYC high schools’ SAT performance, highlighting schools with exceptional math scores, overall top performers, and boroughs with the widest range of student outcomes. These insights are useful for targeting educational support, informing parents, and shaping policy decisions.
